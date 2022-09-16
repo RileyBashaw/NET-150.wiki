@@ -69,6 +69,18 @@ How to find a protocol in Wireshark.
 Once you have ran the packet capture, you will find a protocol by filtering for it via the display filter.
 
 
+**Lab 3.1**
+
+During this lab, we worked with Kali Linux to look at Address Resolution Protocol operations to see how layers 2 and 3 work together.
+
+Part of this lab was done on Champlain Wifi.
+
+Default Gateway is 172.19.95.255
+
+
+
+
+
 
 
 
