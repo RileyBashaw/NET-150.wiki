@@ -73,9 +73,54 @@ Once you have ran the packet capture, you will find a protocol by filtering for 
 
 During this lab, we worked with Kali Linux to look at Address Resolution Protocol operations to see how layers 2 and 3 work together.
 
-Part of this lab was done on Champlain Wifi.
+Part of this lab was done on my home network.
 
-Default Gateway is 172.19.95.255
+Default Gateway is 192.168.1.1
+
+- Note - Use Sudo command in order to utilize administrative commands on personal machines.
+
+Deliverable 1:
+MAC address is 48:77:46:d6:d6:c2
+
+Deliverable 2:
+Arp Reply is found in Assignment upload.
+
+Deliverable 3:
+Message sent to the ARP Request was "Who has 192.168.1.1? Tell 192.168.1.105"
+The Message received was "192.168.1.1 is at 48:77:46:d6:d6:c2"
+
+I Pinged my file server since I am at home
+
+Deliverable 4:
+Had to use secondary computer to get screenshot of where the results would be
+
+Delivery 5:
+Submitted on Canvas via files.
+
+Delivery 6:
+I never got a reply from the google DNS server, all I did was keep sending the request for their IP.
+
+To dump my Arp Cache, I used "Sudo arp -d" and then the IP of the default gateway that I was using.
+
+
+**Lab 3.2**
+During this lab we checked out broadcast domains on LAN!
+
+Deliverable 1:
+When I asked the system to ping 8.8.8.8, it asked who had 172.20.10.1
+
+The source MAC address was d0:53:49:10:60:11
+The MAC Address destination was 8a:79:85:17:64
+
+I don't think that this MAC address is Google's, because Google has thousands of servers running, and giving out the MAC address of any of their machines could prove dangerous. I believe it is my own reflecting back at me, because the IP it asked about was 172.20.10.1, which is very similar to my own, which ends in a 2.
+
+
+Unfortunately due to me being at home and my Kali laptop dying, I was unable to complete part II of the work, which I hope I can have the chance to make up Monday when I return if possible!
+
+
+
+
+
 
 
 
