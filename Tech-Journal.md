@@ -177,7 +177,13 @@ Connecting to the router was difficult due to troubleshooting the connectivity i
 
 
 
+**Lab 6-2**
 
+Deliverable 3:
+
+I found this lab to be quite honestly easier than many previous ones. Having a video to watch and refer was a great learning tool and resource for me to refer to while creating my network. I would love to have this kind of lab again, given the visual aid of seeing someone do the work is very helpful for me given I'm a visual learner.
+
+One of the difficulties I had was with the serial port on the router, however, once I figured out I had set one of them to the wrong clock speed I immediately was able to fix the issue. Aside from this, I had no other struggles during this lab.
 
 
 
