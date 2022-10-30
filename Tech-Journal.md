@@ -187,8 +187,11 @@ One of the difficulties I had was with the serial port on the router, however, o
 
 
 
+Lab 10-1 Notes:
 
+Configuring RIPv2 is very easy, as it only includes selecting the RIP category in the configuration category, and afterwards going to the command prompt within packet tracer (CLI) and typing router rip, version 2, network (desired IP).
 
+I fortunately didn't encounter any issues in this lab aside from getting on internet again with my work laptop to submit it!
 
 
 
