@@ -196,3 +196,18 @@ I fortunately didn't encounter any issues in this lab aside from getting on inte
 
 
 
+Lab 11-1
+
+Why can't PC's on different VLANs ping one another?
+Answer: Given the computers are setup in a VLAN, they can only communicate with the given VLAN numbers that they were assigned, like PCs setup on the 10 network cannot communicate with the ones on the 20, and so forth. Given they are setup to talk to each other through the switches, they are setup as their own separate networks of computers, so only the desired computers can communicate with each other.
+
+Journal Entries:
+Creating a VLAN is very simple, you go to the configuration section in the switch, and add the desired name and VLAN number. After this, you add the given VLAN number to the desired ethernet port, so it knows which ports the specially assigned PCs will be talking on (This creates the Access port). Creating the Trunk port allows for the switches to link together and allow for the VLANs to mesh together, given they have the same VLAN number. In order to do this you choose Trunk instead of Access within the port setting for ethernet on the switch, and make sure you choose your desired VLAN numbers.
+
+
+
+
+
+
+
+
