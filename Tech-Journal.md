@@ -206,6 +206,21 @@ Creating a VLAN is very simple, you go to the configuration section in the switc
 
 
 
+Lab 12-2
+
+
+In order to configure the wireless router, you need to use the GUI, which is set up like an IRL router config.
+
+In order to connect the routers and server, I needed to use crossover cables, otherwise the network wouldn't connect.
+
+In order to connect to the Web Server, use http://192.168.30.15, as it directs you to the page that the server hosts!
+
+Connecting to the wireless router results in dashed lines that represent a wireless signal.
+
+One of the difficulties I had with this lab was redoing the router configuration after I forgot to save my profile within the router, so make sure to save your progress!
+
+
+
 
 
 
